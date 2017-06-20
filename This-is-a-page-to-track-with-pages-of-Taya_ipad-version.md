@@ -1,4 +1,4 @@
-* Homepage 
-** Hamburger menu.
-*** [[About]]
-*** [[Dream land]]
+# Homepage 
+## Hamburger menu.
+### [[About]]
+### [[Dream land]]
